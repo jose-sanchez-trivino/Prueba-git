@@ -1,6 +1,10 @@
 
 
 function login_empleados(){
-    prompt("introduce la clave de empleado");
+    let contrasena= prompt("introduce la clave de empleado");
     
+    if(contrasena == "nombre"){
+        window.location.href = "Empleados.html"
+    }
+
 }
