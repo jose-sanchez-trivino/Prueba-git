@@ -8,3 +8,7 @@ function login_empleados(){
     }
 
 }
+//va a ser para guardar los datos que se introduzcan al form en un formato básico pero va a estar vacío de momento
+function DescargaDocumento(){
+
+}
