@@ -10,13 +10,15 @@ table{
     border:1px solid #111111;
     border-color: #111111;
     margin:20px 20px;
+    flex:1;
     border-collapse:collapse;
-    
 }
+
 td,th{
     border:1px solid #111111;
     padding:12px 15px;
     text-align: center;
+    flex:1;
     
 }
 
@@ -74,7 +76,11 @@ ul li a:hover{
 }
 
 .imagen_muestra{
-    width:300px;
+    display:flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 300px;
     height:auto;
     border-radius:  5px;
+    flex:0,5;
 }

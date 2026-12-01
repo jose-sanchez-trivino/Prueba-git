@@ -6,6 +6,9 @@ function login_empleados(){
     if(contrasena == "nombre"){
         window.location.href = "Empleados.html"
     }
+    else{
+        window.alert("no es la contraseña correcta")
+    }
 
 }
 //va a ser para guardar los datos que se introduzcan al form en un formato básico pero va a estar vacío de momento
