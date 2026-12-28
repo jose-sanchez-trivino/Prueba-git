@@ -19,7 +19,7 @@ td,th{
     padding:12px 15px;
     text-align: center;
     flex:1;
-    
+
 }
 
 header{
@@ -32,7 +32,7 @@ main{
 
 footer{
     background-color: #111111;
-    
+
 }
 
 button{
@@ -40,17 +40,17 @@ button{
     background-color: #111;
     color:white;
     width:180px;
-    height: 45px;
+    height: 50px;
     box-sizing: border-box;
     flex-shrink:0;
-    flex-grow:0; 
+    flex-grow:0;
     display: inline-flex;
     align-items: center;
     justify-content:center;
     border-radius:25px;
 }
 button:hover{
-    background-color:#3f3f3f 
+    background-color:#3f3f3f
 }
 ul{
     list-style-type: none;
